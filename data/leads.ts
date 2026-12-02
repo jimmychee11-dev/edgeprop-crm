@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-01T02:04:36.444Z | Leads: 5311
+// Updated: 2026-12-02T02:04:04.040Z | Leads: 5314
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -106512,5 +106512,65 @@ export const leads: Lead[] = [
     "website": "",
     "address": "",
     "notes": "$1 billion fund whose investors include the Export-Import Bank of China. Announced investment in Racks Central in June to support overseas expansion. Investment amount not disclosed in article. ESR is sub-advisor."
+  },
+  {
+    "id": 7039,
+    "date": "2026-12-02",
+    "articleTitle": "Thakral buys office space at Hong Kong's Billion Centre for $12.64 mil",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/thakral-buys-office-space-hong-kongs-billion-centre-1264-mil",
+    "source": "EdgeProp",
+    "company": "Thakral",
+    "person": "",
+    "role": "Buyer",
+    "intent": "BUY",
+    "property": "Office space at Billion Centre, Hong Kong",
+    "sector": "International",
+    "valueNum": 12.64,
+    "value": "$12.64 mil",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Billion Centre, Hong Kong",
+    "notes": "Based on headline only. The article body was blocked by a Cloudflare verification page, so seller, broker, and unit details are unknown. Currency is not specified in the headline; treated as stated ($12.64 mil) and may be HKD rather than SGD."
+  },
+  {
+    "id": 7040,
+    "date": "2026-12-01",
+    "articleTitle": "Unprecedented CMBS debt wipeout is coming for two Hilton hotels",
+    "sourceUrl": "https://www.businesstimes.com.sg/property/unprecedented-cmbs-debt-wipeout-coming-two-hilton-hotels",
+    "source": "Business Times",
+    "company": "Brookfield Asset Management",
+    "person": "",
+    "role": "Former owner / borrower (affiliates)",
+    "intent": "SELL",
+    "property": "Hilton Portland Downtown and Duniway Portland (782 rooms, downtown Portland, Oregon)",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "US$270M acquisition in 2015; US$36.6M renovations; current appraisal about US$58M combined",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Downtown Portland, Oregon, USA",
+    "notes": "Affiliates acquired the hotels in 2015 and defaulted on the mortgage in 2020. The CMBS trust took ownership of the loan after foreclosure in 2023. Brookfield's exit is through foreclosure, not a voluntary sale."
+  },
+  {
+    "id": 7041,
+    "date": "2026-12-01",
+    "articleTitle": "Unprecedented CMBS debt wipeout is coming for two Hilton hotels",
+    "sourceUrl": "https://www.businesstimes.com.sg/property/unprecedented-cmbs-debt-wipeout-coming-two-hilton-hotels",
+    "source": "Business Times",
+    "company": "Situs AMC",
+    "person": "",
+    "role": "Special servicer for the CMBS trust",
+    "intent": "ADVISORY",
+    "property": "Hilton Portland Downtown and Duniway Portland (782 rooms, downtown Portland, Oregon)",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "Servicer advanced about US$53M for property costs; current appraisal about US$58M combined",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Downtown Portland, Oregon, USA",
+    "notes": "Manages the distressed hotels for the bondholder-controlled trust. Plans minor improvements and to hold for a possible 2027-2028 recovery. No sale has been announced. Did not respond to comment requests."
   }
 ]
