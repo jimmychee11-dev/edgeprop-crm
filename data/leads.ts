@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-02T02:04:04.040Z | Leads: 5314
+// Updated: 2026-12-03T02:04:11.054Z | Leads: 5315
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -106572,5 +106572,25 @@ export const leads: Lead[] = [
     "website": "",
     "address": "Downtown Portland, Oregon, USA",
     "notes": "Manages the distressed hotels for the bondholder-controlled trust. Plans minor improvements and to hold for a possible 2027-2028 recovery. No sale has been announced. Did not respond to comment requests."
+  },
+  {
+    "id": 7042,
+    "date": "2026-12-02",
+    "articleTitle": "Coliwoo Hotel Changi Expo set to open in January",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/coliwoo-hotel-changi-expo-set-open-january",
+    "source": "EdgeProp",
+    "company": "Coliwoo Holdings",
+    "person": "",
+    "role": "Operator / Project developer (Coliwoo Hotel Changi Expo)",
+    "intent": "LAUNCH",
+    "property": "Coliwoo Hotel Changi Expo",
+    "sector": "Hotel",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "2 Changi Business Park Avenue 1, Singapore",
+    "notes": "Singapore-listed co-living provider opening a 368-room hotel in January 2027, the second eastern Singapore hospitality project announced in July 2026 after Coliwoo Resort Changi. Announced via Dec 1 release. Article does not disclose deal value, ownership structure, or contact details."
   }
 ]
