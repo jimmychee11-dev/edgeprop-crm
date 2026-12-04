@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-03T02:04:11.054Z | Leads: 5315
+// Updated: 2026-12-04T02:04:09.563Z | Leads: 5318
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -106592,5 +106592,65 @@ export const leads: Lead[] = [
     "website": "",
     "address": "2 Changi Business Park Avenue 1, Singapore",
     "notes": "Singapore-listed co-living provider opening a 368-room hotel in January 2027, the second eastern Singapore hospitality project announced in July 2026 after Coliwoo Resort Changi. Announced via Dec 1 release. Article does not disclose deal value, ownership structure, or contact details."
+  },
+  {
+    "id": 7043,
+    "date": "2026-12-01",
+    "articleTitle": "Upper Serangoon Road building with hotel redevelopment potential for sale",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/upper-serangoon-road-building-hotel-redevelopment-potential-sale",
+    "source": "EdgeProp",
+    "company": "SLP International Property Consultants",
+    "person": "",
+    "role": "Marketing agent",
+    "intent": "BROKER",
+    "property": "764 and 766 Upper Serangoon Road",
+    "sector": "Hotel",
+    "valueNum": 0,
+    "value": "Not disclosed",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "764 and 766 Upper Serangoon Road, Singapore",
+    "notes": "Marketing hotel site via EOI closing 4pm, 22 Dec (2026). Site is 3,061 sq ft, hotel-zoned, GPR 3.0, 199-year leasehold from Jan 2023. Approved scheme: 5-storey hotel, 36 guestrooms, restaurant, takeaway; GFA 9,184 sq ft (7,770 sq ft hotel, 1,414 sq ft commercial). Currently vacant after Nanyang Neo Clan Association relocated. Expected buyers: hospitality investors, developers, established hotel operators. Seller not named in article; no asking price disclosed."
+  },
+  {
+    "id": 7044,
+    "date": "2026-11-17",
+    "articleTitle": "US Clamps Down on Chip Exports to SE Asia in Wake of Nvidia Scandal",
+    "sourceUrl": "https://www.mingtiandi.com/real-estate/data-centres/us-clamps-down-on-chip-exports-to-se-asia-in-wake-of-nvidia-scandal/",
+    "source": "MingTianDi",
+    "company": "Tencent",
+    "person": "",
+    "role": "Lessee of data centre compute capacity",
+    "intent": "LEASE",
+    "property": "Advanced AI compute capacity (100,000 chips) via Oracle data centres in Southeast Asia",
+    "sector": "Industrial",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Southeast Asia (Malaysia and Thailand data centres referenced)",
+    "notes": "Per FT report cited in article: largest overseas lease ever for Tencent. This is a compute-access lease, not a property transaction; no price disclosed. Treat as a lead with low property-deal certainty."
+  },
+  {
+    "id": 7045,
+    "date": "2026-11-17",
+    "articleTitle": "US Clamps Down on Chip Exports to SE Asia in Wake of Nvidia Scandal",
+    "sourceUrl": "https://www.mingtiandi.com/real-estate/data-centres/us-clamps-down-on-chip-exports-to-se-asia-in-wake-of-nvidia-scandal/",
+    "source": "MingTianDi",
+    "company": "Oracle",
+    "person": "",
+    "role": "Lessor / data centre operator providing compute capacity",
+    "intent": "LEASE",
+    "property": "Data centre capacity in Southeast Asia leased to Tencent (100,000 advanced AI chips)",
+    "sector": "Industrial",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Southeast Asia (Malaysia and Thailand data centres referenced)",
+    "notes": "Named only as the operator whose SE Asia data centres were used for the Tencent lease, per FT report cited in article. No price or property details disclosed. Low certainty as a property transaction."
   }
 ]
