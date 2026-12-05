@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-04T02:04:09.563Z | Leads: 5318
+// Updated: 2026-12-05T02:20:27.805Z | Leads: 5322
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -106652,5 +106652,85 @@ export const leads: Lead[] = [
     "website": "",
     "address": "Southeast Asia (Malaysia and Thailand data centres referenced)",
     "notes": "Named only as the operator whose SE Asia data centres were used for the Tencent lease, per FT report cited in article. No price or property details disclosed. Low certainty as a property transaction."
+  },
+  {
+    "id": 7046,
+    "date": "2026-12-05",
+    "articleTitle": "Tuan Sing completes Westgate Tower $600 mil buy; Raffles Education unit sells China student dorms",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/tuan-sing-completes-westgate-tower-600-mil-buy-raffles-education-unit-sells-china-student-dorms",
+    "source": "EdgeProp",
+    "company": "Tuan Sing",
+    "person": "",
+    "role": "",
+    "intent": "BUY",
+    "property": "Westgate Tower",
+    "sector": "Office",
+    "valueNum": 600,
+    "value": "$600 million",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "",
+    "notes": "Headline only: article body was a Cloudflare bot-verification page. Headline says Tuan Sing completed the Westgate Tower purchase for $600 million. Seller and address not stated in the available text."
+  },
+  {
+    "id": 7047,
+    "date": "2026-12-05",
+    "articleTitle": "Tuan Sing completes Westgate Tower $600 mil buy; Raffles Education unit sells China student dorms",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/tuan-sing-completes-westgate-tower-600-mil-buy-raffles-education-unit-sells-china-student-dorms",
+    "source": "EdgeProp",
+    "company": "Raffles Education (unit, name not stated)",
+    "person": "",
+    "role": "",
+    "intent": "SELL",
+    "property": "China student dormitories",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "China",
+    "notes": "Headline only: article body unavailable. Headline says a Raffles Education unit sold China student dorms. Buyer and deal value not stated."
+  },
+  {
+    "id": 7048,
+    "date": "2026-12-05",
+    "articleTitle": "CapitaLand Ascott Trust to sell Sydney Central Hotel for A$210.5 mil to Hotel Grand Central ",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/capitaland-ascott-trust-sell-sydney-central-hotel-a2105-mil-hotel-grand-central",
+    "source": "EdgeProp",
+    "company": "CapitaLand Ascott Trust",
+    "person": "",
+    "role": "Seller (Trustee-Manager of CapitaLand Ascott Trust)",
+    "intent": "SELL",
+    "property": "Sydney Central Hotel",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "A$210.5M",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Sydney, Australia",
+    "notes": "Title only: the article body was not retrieved (Cloudflare verification page). Deal value is in AUD (A$210.5M); SGD conversion not applied. Verify details against the full article."
+  },
+  {
+    "id": 7049,
+    "date": "2026-12-05",
+    "articleTitle": "CapitaLand Ascott Trust to sell Sydney Central Hotel for A$210.5 mil to Hotel Grand Central ",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/capitaland-ascott-trust-sell-sydney-central-hotel-a2105-mil-hotel-grand-central",
+    "source": "EdgeProp",
+    "company": "Hotel Grand Central",
+    "person": "",
+    "role": "Buyer",
+    "intent": "BUY",
+    "property": "Sydney Central Hotel",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "A$210.5M",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Sydney, Australia",
+    "notes": "Title only: the article body was not retrieved (Cloudflare verification page). Deal value is in AUD (A$210.5M); SGD conversion not applied. Verify details against the full article."
   }
 ]
