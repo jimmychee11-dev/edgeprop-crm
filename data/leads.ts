@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-06T02:44:26.672Z | Leads: 5322
+// Updated: 2026-12-07T02:42:20.995Z | Leads: 5322
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
