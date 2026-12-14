@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-13T02:05:54.926Z | Leads: 5356
+// Updated: 2026-12-14T13:38:37.088Z | Leads: 5358
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -107412,5 +107412,59 @@ export const leads: Lead[] = [
     "website": "",
     "address": "",
     "notes": "Acted for Project Q; did not respond to press comment request."
+  },
+  {
+    "id": 7084,
+    "date": "2026-08-05",
+    "articleTitle": "Why some young Singaporeans are opting out of the homeownership path",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/why-some-young-singaporeans-are-opting-out-homeownership-path",
+    "source": "EdgeProp",
+    "company": "Coliwoo",
+    "person": "",
+    "role": "Hotel operator, redevelopment partner for Wilmer Place",
+    "intent": "REDEVELOP",
+    "property": "Wilmer Place",
+    "sector": "Hotel",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Wilmer Place",
+    "notes": "From the 'Read also' headline link only, not the article body. Headline says Coliwoo and Oxley's Chings will redevelop Wilmer Place into a hotel with a fresh 99-year lease. Value not stated.",
+    "altSources": [
+      {
+        "source": "EdgeProp",
+        "url": "https://www.edgeprop.sg/property-news/co-living-senior-housing-sharper-investor-focus-lines-blur-between-living-formats",
+        "title": "Co-living, senior housing in sharper investor focus; lines blur between living formats"
+      }
+    ]
+  },
+  {
+    "id": 7085,
+    "date": "2026-08-05",
+    "articleTitle": "Why some young Singaporeans are opting out of the homeownership path",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/why-some-young-singaporeans-are-opting-out-homeownership-path",
+    "source": "EdgeProp",
+    "company": "Oxley's Chings",
+    "person": "",
+    "role": "Developer, redevelopment partner for Wilmer Place",
+    "intent": "REDEVELOP",
+    "property": "Wilmer Place",
+    "sector": "Hotel",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Wilmer Place",
+    "notes": "From the 'Read also' headline link only, not the article body. Headline says Coliwoo and Oxley's Chings will redevelop Wilmer Place into a hotel with a fresh 99-year lease. Value not stated. Partner name taken as written in the headline.",
+    "altSources": [
+      {
+        "source": "EdgeProp",
+        "url": "https://www.edgeprop.sg/property-news/co-living-senior-housing-sharper-investor-focus-lines-blur-between-living-formats",
+        "title": "Co-living, senior housing in sharper investor focus; lines blur between living formats"
+      }
+    ]
   }
 ]
