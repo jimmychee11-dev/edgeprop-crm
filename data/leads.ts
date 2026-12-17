@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-16T03:04:27.625Z | Leads: 5365
+// Updated: 2026-12-17T02:07:35.294Z | Leads: 5368
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -107606,5 +107606,65 @@ export const leads: Lead[] = [
     "website": "",
     "address": "Tyrwhitt Road; Irrawaddy Road; Hong Kong Street; Middle Road, Singapore",
     "notes": "Franchisor party to the franchise agreements under which La Vie will operate the four hotels from January 2027. Owner of the hotel brands; the article does not name the property owners."
+  },
+  {
+    "id": 7093,
+    "date": "2026-08-25",
+    "articleTitle": "Where private senior living fits in Singapore's ageing landscape",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/where-private-senior-living-fits-singapores-ageing-landscape",
+    "source": "EdgeProp",
+    "company": "Perennial Holdings",
+    "person": "",
+    "role": "Operator / developer of Perennial Living, 28 Parry Avenue",
+    "intent": "LAUNCH",
+    "property": "Perennial Living, 28 Parry Avenue (195,000 sq ft purpose-built assisted-living facility with 200 assisted-living apartments, 100 nursing beds, memory-care spaces and a 1.5ha therapeutic park)",
+    "sector": "Commercial",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "28 Parry Avenue, Singapore",
+    "notes": "Newly opened facility. Monthly rates announced Aug 18: from $8,000 for assisted-living apartments and from about $7,600 for nursing suites. Sector is not an exact match in the taxonomy; Commercial used as the closest fit for a senior-care operator. No transaction value disclosed."
+  },
+  {
+    "id": 7094,
+    "date": "2026-08-25",
+    "articleTitle": "Where private senior living fits in Singapore's ageing landscape",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/where-private-senior-living-fits-singapores-ageing-landscape",
+    "source": "EdgeProp",
+    "company": "Minmed Homes",
+    "person": "",
+    "role": "Operator of upcoming flagship senior co-living project",
+    "intent": "LAUNCH",
+    "property": "Upcoming flagship senior co-living project to be operated out of a landed home, with shared stay-in care",
+    "sector": "Commercial",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "",
+    "notes": "Project is upcoming; the article gives no launch date, location or value. Sector is not an exact match; Commercial used as the closest fit for a senior co-living operator. Operating out of a landed home, but this is a care-operator deal, not a residential sale."
+  },
+  {
+    "id": 7095,
+    "date": "2026-12-16",
+    "articleTitle": "Only one prime logistics development is due next year.",
+    "sourceUrl": "https://sbr.com.sg/commercial-property/news/industrial-rents-could-climb-3-in-2027-tight-supply",
+    "source": "SBR",
+    "company": "ESR Group",
+    "person": "",
+    "role": "Developer",
+    "intent": "LEASE",
+    "property": "Sunview Logistics & Container Hub",
+    "sector": "Industrial",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "",
+    "notes": "Prime logistics development due in 2027. About 70% of space is already committed to two anchor tenants, leaving roughly 30% available for lease on completion. Source article is market commentary from Cushman & Wakefield, which is not itself a deal party."
   }
 ]
