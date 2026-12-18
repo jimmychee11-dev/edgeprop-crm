@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-17T02:07:35.294Z | Leads: 5368
+// Updated: 2026-12-18T02:08:19.073Z | Leads: 5369
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -107666,5 +107666,25 @@ export const leads: Lead[] = [
     "website": "",
     "address": "",
     "notes": "Prime logistics development due in 2027. About 70% of space is already committed to two anchor tenants, leaving roughly 30% available for lease on completion. Source article is market commentary from Cushman & Wakefield, which is not itself a deal party."
+  },
+  {
+    "id": 7096,
+    "date": "2026-12-17",
+    "articleTitle": "New estate, mature town: What Chencharu’s new integrated development could mean for Yishun homebuyers",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/new-estate-mature-town-what-chencharus-new-integrated-development-could-mean-yishun-homebuyers",
+    "source": "EdgeProp",
+    "company": "Evia Real Estate",
+    "person": "",
+    "role": "Picture credit for the Chencharu Central Residences artist's impression; likely marketing agent (unconfirmed)",
+    "intent": "BROKER",
+    "property": "Chencharu Central Residences (integrated development, Chencharu Close, Yishun)",
+    "sector": "Mixed",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Chencharu Close, Yishun (beside Khatib MRT Station)",
+    "notes": "Article caption credits Evia Real Estate for the artist's impression of the upcoming development, which includes up to 875 private homes above a bus interchange, a hawker centre and retail space. The developer is not named in the text, and Evia's role is inferred from the picture credit only. The article is truncated and the launch details are not given. Contact details omitted because the only email in the article belongs to the EdgeProp journalist."
   }
 ]
