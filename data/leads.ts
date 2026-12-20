@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-19T02:14:06.187Z | Leads: 5375
+// Updated: 2026-12-20T02:12:36.786Z | Leads: 5377
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -107806,5 +107806,45 @@ export const leads: Lead[] = [
     "website": "",
     "address": "Duxton Road, Duxton Hill, Tras Street, Neil Road, Tanjong Pagar, Singapore",
     "notes": "Largest shophouse acquisition in Singapore per article. Seller not named. Deal value not disclosed. Firm is repurposing heritage shophouses with local artists and businesses and plans to manage Duxton and Tanjong Pagar as one integrated precinct."
+  },
+  {
+    "id": 7103,
+    "date": "2026-05-26",
+    "articleTitle": "Investors turn to logistics, industrial, urban residential opportunities in Southeast Asia: Aprea",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/investors-turn-logistics-industrial-urban-residential-properties-southeast-asia-aprea",
+    "source": "EdgeProp",
+    "company": "Deluge Corp",
+    "person": "",
+    "role": "Buyer",
+    "intent": "BUY",
+    "property": "Freehold industrial land in Johor, Malaysia",
+    "sector": "Industrial",
+    "valueNum": 0,
+    "value": "RM11.17 mil",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Johor, Malaysia",
+    "notes": "Named only in a 'Read also' headline within the article, not in the article body. Price is in RM, so valueNum is left at 0 rather than converted to SGD."
+  },
+  {
+    "id": 7104,
+    "date": "2026-12-14",
+    "articleTitle": "Compelling investment opportunities in Singapore industrial and logistics real estate: Partners Group",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/compelling-investment-opportunities-singapore-industrial-and-logistics-real-estate-partners-group",
+    "source": "EdgeProp",
+    "company": "ESR",
+    "person": "",
+    "role": "Developer launching large-scale logistics development (groundbreaking)",
+    "intent": "LAUNCH",
+    "property": "Large-scale logistics development, Greater Tokyo (Japan)",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "JPY120 billion",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Greater Tokyo, Japan",
+    "notes": "Only mentioned in a 'Read also' teaser linked from the article, not discussed in the article body. Overseas deal, so Singapore relevance is limited. Value is in JPY and not converted to SGD."
   }
 ]
