@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-23T03:37:59.824Z | Leads: 5388
+// Updated: 2026-12-24T02:36:15.322Z | Leads: 5391
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -108066,5 +108066,65 @@ export const leads: Lead[] = [
     "website": "",
     "address": "",
     "notes": "Pushed planned Singapore REIT listing into 2027. Offering was set to include 14 properties."
+  },
+  {
+    "id": 7116,
+    "date": "2026-12-23",
+    "articleTitle": "Collective sales rebound to $2.6 bil in 2026 amid selective buying",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/collective-sales-rebound-26-bil-2026-amid-selective-buying",
+    "source": "EdgeProp",
+    "company": "Kingsford Group",
+    "person": "",
+    "role": "Buyer, en bloc acquisition",
+    "intent": "BUY",
+    "property": "Tan Boon Liat Building (15-storey freehold industrial building), Outram Road",
+    "sector": "Industrial",
+    "valueNum": 950,
+    "value": "$950 million",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Outram Road, adjacent to Havelock MRT Station, Singapore",
+    "notes": "Bought en bloc at a 5% discount to the $1 billion reserve price set when the tender launched in February 2026, and 17.4% below the $1.15 billion reserve from the February 2025 en bloc attempt. Site spans two Business 1 zoned plots. Deal is subject to fulfilment of conditions and owners' approval. Seller and marketing agent are not named in the excerpt."
+  },
+  {
+    "id": 7117,
+    "date": "2026-12-22",
+    "articleTitle": "8M Real Estate acquires 43 Tanjong Pagar conservation shophouses for over $500 mil",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/8m-real-estate-acquires-43-tanjong-pagar-conservation-shophouses-over-500-mil",
+    "source": "EdgeProp",
+    "company": "8M Real Estate",
+    "person": "Jocelyn Hao",
+    "role": "CEO",
+    "intent": "BUY",
+    "property": "Portfolio of 43 conservation shophouses in the Tanjong Pagar Conservation Area",
+    "sector": "Shophouse",
+    "valueNum": 500,
+    "value": "over $500 mil",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Duxton Road, Duxton Hill, Tras Street, Neil Road, Tanjong Pagar",
+    "notes": "Completed purchase announced via 8M press release dated Dec 18 (2026). Largest single-portfolio purchase of Singapore conservation houses by number of properties. Lifts 8M's shophouse portfolio from 68 to 111 across five precincts. Co-founded in 2014 by Ashish Manchharam and Wai Tang; wholly owned by Hong Kong-based Crane Capital and backed by Washington State Investment Board."
+  },
+  {
+    "id": 7118,
+    "date": "2026-12-22",
+    "articleTitle": "8M Real Estate acquires 43 Tanjong Pagar conservation shophouses for over $500 mil",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/8m-real-estate-acquires-43-tanjong-pagar-conservation-shophouses-over-500-mil",
+    "source": "EdgeProp",
+    "company": "Arcc Holdings",
+    "person": "Tony Chen",
+    "role": "Founder",
+    "intent": "SELL",
+    "property": "Portfolio of 43 conservation shophouses in the Tanjong Pagar Conservation Area",
+    "sector": "Shophouse",
+    "valueNum": 500,
+    "value": "over $500 mil",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Duxton Road, Duxton Hill, Tras Street, Neil Road, Tanjong Pagar",
+    "notes": "Singapore-based private investment group, founded by property investor Tony Chen. Seller of the portfolio to 8M Real Estate. Tony Chen is named as founder only; not confirmed as a deal contact."
   }
 ]
