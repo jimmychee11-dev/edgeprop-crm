@@ -108115,5 +108115,25 @@
     "website": "",
     "address": "Duxton Road, Duxton Hill, Tras Street, Neil Road, Tanjong Pagar",
     "notes": "Singapore-based private investment group, founded by property investor Tony Chen. Seller of the portfolio to 8M Real Estate. Tony Chen is named as founder only; not confirmed as a deal contact."
+  },
+  {
+    "id": 7119,
+    "date": "2026-12-21",
+    "articleTitle": "Commercial mega-deals lift investment sales to record high in 2026",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/commercial-mega-deals-lift-investment-sales-record-high-2026",
+    "source": "EdgeProp",
+    "company": "Kingsford Group",
+    "person": "",
+    "role": "Buyer",
+    "intent": "BUY",
+    "property": "Tan Boon Liat Building",
+    "sector": "Office",
+    "valueNum": 950,
+    "value": "$950 million",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "",
+    "notes": "Agreed to buy the building en bloc for $950M, the largest en bloc deal of 2026 per the article. Seller, marketing agent and address are not named in the available text (article truncated). Sector inferred as Office from the commercial context; verify the building's classification."
   }
 ]
