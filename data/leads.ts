@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-26T02:14:37.406Z | Leads: 5392
+// Updated: 2026-12-27T13:48:08.776Z | Leads: 5395
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -108146,5 +108146,65 @@ export const leads: Lead[] = [
     "website": "",
     "address": "",
     "notes": "Agreed to buy the building en bloc for $950M, the largest en bloc deal of 2026 per the article. Seller, marketing agent and address are not named in the available text (article truncated). Sector inferred as Office from the commercial context; verify the building's classification."
+  },
+  {
+    "id": 7120,
+    "date": "2026-12-23",
+    "articleTitle": "Tight supply to drive office rents in 2027; AI and co-working bring fresh demand",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/tight-supply-drive-office-rents-2027-ai-and-co-working-bring-fresh-demand",
+    "source": "EdgeProp",
+    "company": "Databricks",
+    "person": "",
+    "role": "Tenant (occupier)",
+    "intent": "LEASE",
+    "property": "IOI Central Boulevard Towers, Marina Bay",
+    "sector": "Office",
+    "valueNum": 0,
+    "value": "32,000 sq ft",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Marina Bay, Singapore",
+    "notes": "US analytics and AI company taking up 32,000 sq ft as its regional headquarters. Source: photo caption."
+  },
+  {
+    "id": 7121,
+    "date": "2026-11-26",
+    "articleTitle": "Wider GFA exemptions for developers, more funding support for green building upgrades",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/wider-gfa-exemptions-developers-more-funding-support-green-building-upgrades",
+    "source": "EdgeProp",
+    "company": "Ho Bee Land",
+    "person": "",
+    "role": "Landlord (historic London office building)",
+    "intent": "LEASE",
+    "property": "Historic London office building (Ho Bee Land)",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "London, UK",
+    "notes": "From a 'Read also' link in the article, not the main policy story. Macfarlanes is leasing 268,000 sq ft. Lease value not stated."
+  },
+  {
+    "id": 7122,
+    "date": "2026-11-26",
+    "articleTitle": "Wider GFA exemptions for developers, more funding support for green building upgrades",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/wider-gfa-exemptions-developers-more-funding-support-green-building-upgrades",
+    "source": "EdgeProp",
+    "company": "Macfarlanes",
+    "person": "",
+    "role": "Tenant (lessee)",
+    "intent": "LEASE",
+    "property": "Historic London office building (Ho Bee Land)",
+    "sector": "International",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "London, UK",
+    "notes": "From a 'Read also' link in the article, not the main policy story. Leasing 268,000 sq ft. Lease value not stated."
   }
 ]
