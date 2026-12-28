@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-27T13:48:08.776Z | Leads: 5395
+// Updated: 2026-12-28T02:06:46.713Z | Leads: 5397
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -108206,5 +108206,45 @@ export const leads: Lead[] = [
     "website": "",
     "address": "London, UK",
     "notes": "From a 'Read also' link in the article, not the main policy story. Leasing 268,000 sq ft. Lease value not stated."
+  },
+  {
+    "id": 7123,
+    "date": "2026-12-25",
+    "articleTitle": "Vietnam's The Grand Ho Tram complex opens 575-key Ixora Grand resort; Marriott Hotels enters Hoi An",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/vietnams-grand-ho-tram-complex-opens-575-key-ixora-grand-resort-marriott-hotels-enters-hoi",
+    "source": "EdgeProp",
+    "company": "Lodgis Hospitality Holdings",
+    "person": "",
+    "role": "Owner / developer of The Grand Ho Tram (JV of Warburg Pincus and VinaCapital)",
+    "intent": "LAUNCH",
+    "property": "Ixora Grand Ho Tram by Fusion (575 keys: 512 residences and 63 private villas), part of The Grand Ho Tram, Ho Tram, southern Vietnam",
+    "sector": "Hotel",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Ho Tram, Vietnam (about 120km southeast of Ho Chi Minh City)",
+    "notes": "Opening of a new resort, the fourth at The Grand Ho Tram, announced in a December release. Article names Warburg Pincus and VinaCapital as Lodgis JV partners, and mentions a further 35ha expansion, but the excerpt is truncated and gives no deal values."
+  },
+  {
+    "id": 7124,
+    "date": "2026-12-17",
+    "articleTitle": "Trade exhibitions are integrated with local industries and commercial spaces.",
+    "sourceUrl": "https://sbr.com.sg/hotels-tourism/event-news/taiwans-model-offers-insights-singapores-mice-sector",
+    "source": "SBR",
+    "company": "Singapore Tourism Board (STB)",
+    "person": "",
+    "role": "Project initiator; planned issuer of RFP to appoint master developer and MICE operator",
+    "intent": "LAUNCH",
+    "property": "Downtown MICE Hub (proposed), integrating convention facilities with accommodation, retail, dining, entertainment and attractions",
+    "sector": "Mixed",
+    "valueNum": 0,
+    "value": "",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Straits View, near Marina Bay",
+    "notes": "Study stage only. STB intends to launch an RFP in 2027 to appoint a master developer and MICE operator. Straits View is identified as a potential location, not confirmed. No value disclosed."
   }
 ]
