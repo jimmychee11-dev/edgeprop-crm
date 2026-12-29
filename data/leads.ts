@@ -1,5 +1,5 @@
 // Auto-generated — do not edit manually
-// Updated: 2026-12-28T02:06:46.713Z | Leads: 5397
+// Updated: 2026-12-29T02:05:36.303Z | Leads: 5399
 
 export type Lead = {
   id: number; date: string; articleTitle: string; company: string
@@ -108246,5 +108246,45 @@ export const leads: Lead[] = [
     "website": "",
     "address": "Straits View, near Marina Bay",
     "notes": "Study stage only. STB intends to launch an RFP in 2027 to appoint a master developer and MICE operator. Straits View is identified as a potential location, not confirmed. No value disclosed."
+  },
+  {
+    "id": 7125,
+    "date": "2026-12-29",
+    "articleTitle": "Hines buys five Greater Seoul logistics assets from CBRE Investment Management for S$393.71 mil",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/hines-buys-five-greater-seoul-logistics-assets-cbre-investment-management-s39371-mil",
+    "source": "EdgeProp",
+    "company": "Hines",
+    "person": "",
+    "role": "Buyer",
+    "intent": "BUY",
+    "property": "Five logistics assets in Greater Seoul",
+    "sector": "Industrial",
+    "valueNum": 393.71,
+    "value": "S$393.71 mil",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Greater Seoul, South Korea",
+    "notes": "Derived from headline only (2026-12-29); article body was blocked by a verification page. Overseas logistics deal."
+  },
+  {
+    "id": 7126,
+    "date": "2026-12-29",
+    "articleTitle": "Hines buys five Greater Seoul logistics assets from CBRE Investment Management for S$393.71 mil",
+    "sourceUrl": "https://www.edgeprop.sg/property-news/hines-buys-five-greater-seoul-logistics-assets-cbre-investment-management-s39371-mil",
+    "source": "EdgeProp",
+    "company": "CBRE Investment Management",
+    "person": "",
+    "role": "Seller",
+    "intent": "SELL",
+    "property": "Five logistics assets in Greater Seoul",
+    "sector": "Industrial",
+    "valueNum": 393.71,
+    "value": "S$393.71 mil",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "address": "Greater Seoul, South Korea",
+    "notes": "Derived from headline only (2026-12-29); article body was blocked by a verification page. Overseas logistics deal."
   }
 ]
